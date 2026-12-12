@@ -1,4 +1,4 @@
-# Search Job AI Agent
+# Jop search AI Multi-Agent
 
 ### AI-Powered Multi-Agent Job Search & Matching System
 
